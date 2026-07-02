@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Vale.Integration": {
+      "path": "Vale.Integration.abpmdl"
+    }
+  }
+}

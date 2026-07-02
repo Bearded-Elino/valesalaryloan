@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Vale.Identity": {
+      "path": "Vale.Identity.abpmdl"
+    }
+  }
+}

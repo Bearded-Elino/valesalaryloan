@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Vale.SalaryLoan</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Vale.SalaryLoan.Domain.Shared\Vale.SalaryLoan.Domain.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.11" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Extensions" Version="2.3.11" />
+    <PackageReference Include="Volo.Abp.Emailing" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.Identity.Domain" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Domain.Identity" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.BackgroundJobs.Domain" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.AuditLogging.Domain" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Domain" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Domain" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Domain" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.OpenIddict.Domain" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Domain.OpenIddict" Version="9.3.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Vale.Employer.Domain.Shared">
+      <HintPath>..\..\modules\Employer\src\Vale.Employer.Domain.Shared\obj\Debug\net9.0\ref\Vale.Employer.Domain.Shared.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

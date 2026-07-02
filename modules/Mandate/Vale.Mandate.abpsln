@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Vale.Mandate": {
+      "path": "Vale.Mandate.abpmdl"
+    }
+  }
+}

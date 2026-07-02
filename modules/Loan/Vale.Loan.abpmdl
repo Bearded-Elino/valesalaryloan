@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Vale.Loan.Domain.Shared": {
+      "path": "src/Vale.Loan.Domain.Shared/Vale.Loan.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.Domain": {
+      "path": "src/Vale.Loan.Domain/Vale.Loan.Domain.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.Application.Contracts": {
+      "path": "src/Vale.Loan.Application.Contracts/Vale.Loan.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.Application": {
+      "path": "src/Vale.Loan.Application/Vale.Loan.Application.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.EntityFrameworkCore": {
+      "path": "src/Vale.Loan.EntityFrameworkCore/Vale.Loan.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.MongoDB": {
+      "path": "src/Vale.Loan.MongoDB/Vale.Loan.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.HttpApi": {
+      "path": "src/Vale.Loan.HttpApi/Vale.Loan.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.HttpApi.Client": {
+      "path": "src/Vale.Loan.HttpApi.Client/Vale.Loan.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Vale.Loan.TestBase": {
+      "path": "test/Vale.Loan.TestBase/Vale.Loan.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Vale.Loan.EntityFrameworkCore.Tests": {
+      "path": "test/Vale.Loan.EntityFrameworkCore.Tests/Vale.Loan.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Loan.MongoDB.Tests": {
+      "path": "test/Vale.Loan.MongoDB.Tests/Vale.Loan.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Loan.Domain.Tests": {
+      "path": "test/Vale.Loan.Domain.Tests/Vale.Loan.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Loan.Application.Tests": {
+      "path": "test/Vale.Loan.Application.Tests/Vale.Loan.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Loan.HttpApi.Host": {
+      "path": "host/Vale.Loan.HttpApi.Host/Vale.Loan.HttpApi.Host.abppkg",
+      "folder": "host"
+    },
+    "Vale.Loan.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Vale.Loan.HttpApi.Client.ConsoleTestApp/Vale.Loan.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Vale.Loan.AuthServer": {
+      "path": "host/Vale.Loan.AuthServer/Vale.Loan.AuthServer.abppkg",
+      "folder": "host"
+    },
+    "Vale.Loan.Host.Shared": {
+      "path": "host/Vale.Loan.Host.Shared/Vale.Loan.Host.Shared.abppkg",
+      "folder": "host"
+    }
+  }
+}

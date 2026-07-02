@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Vale.Mandate.Domain.Shared": {
+      "path": "src/Vale.Mandate.Domain.Shared/Vale.Mandate.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.Domain": {
+      "path": "src/Vale.Mandate.Domain/Vale.Mandate.Domain.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.Application.Contracts": {
+      "path": "src/Vale.Mandate.Application.Contracts/Vale.Mandate.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.Application": {
+      "path": "src/Vale.Mandate.Application/Vale.Mandate.Application.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.EntityFrameworkCore": {
+      "path": "src/Vale.Mandate.EntityFrameworkCore/Vale.Mandate.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.MongoDB": {
+      "path": "src/Vale.Mandate.MongoDB/Vale.Mandate.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.HttpApi": {
+      "path": "src/Vale.Mandate.HttpApi/Vale.Mandate.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.HttpApi.Client": {
+      "path": "src/Vale.Mandate.HttpApi.Client/Vale.Mandate.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Vale.Mandate.TestBase": {
+      "path": "test/Vale.Mandate.TestBase/Vale.Mandate.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Vale.Mandate.EntityFrameworkCore.Tests": {
+      "path": "test/Vale.Mandate.EntityFrameworkCore.Tests/Vale.Mandate.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Mandate.MongoDB.Tests": {
+      "path": "test/Vale.Mandate.MongoDB.Tests/Vale.Mandate.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Mandate.Domain.Tests": {
+      "path": "test/Vale.Mandate.Domain.Tests/Vale.Mandate.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Mandate.Application.Tests": {
+      "path": "test/Vale.Mandate.Application.Tests/Vale.Mandate.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Mandate.HttpApi.Host": {
+      "path": "host/Vale.Mandate.HttpApi.Host/Vale.Mandate.HttpApi.Host.abppkg",
+      "folder": "host"
+    },
+    "Vale.Mandate.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Vale.Mandate.HttpApi.Client.ConsoleTestApp/Vale.Mandate.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Vale.Mandate.AuthServer": {
+      "path": "host/Vale.Mandate.AuthServer/Vale.Mandate.AuthServer.abppkg",
+      "folder": "host"
+    },
+    "Vale.Mandate.Host.Shared": {
+      "path": "host/Vale.Mandate.Host.Shared/Vale.Mandate.Host.Shared.abppkg",
+      "folder": "host"
+    }
+  }
+}

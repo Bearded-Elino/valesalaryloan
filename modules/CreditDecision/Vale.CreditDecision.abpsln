@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Vale.CreditDecision": {
+      "path": "Vale.CreditDecision.abpmdl"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Vale.OperationsDashboard": {
+      "path": "Vale.OperationsDashboard.abpmdl"
+    }
+  }
+}

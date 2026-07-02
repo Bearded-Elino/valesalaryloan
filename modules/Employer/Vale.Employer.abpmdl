@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Vale.Employer.Domain.Shared": {
+      "path": "src/Vale.Employer.Domain.Shared/Vale.Employer.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.Domain": {
+      "path": "src/Vale.Employer.Domain/Vale.Employer.Domain.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.Application.Contracts": {
+      "path": "src/Vale.Employer.Application.Contracts/Vale.Employer.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.Application": {
+      "path": "src/Vale.Employer.Application/Vale.Employer.Application.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.EntityFrameworkCore": {
+      "path": "src/Vale.Employer.EntityFrameworkCore/Vale.Employer.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.MongoDB": {
+      "path": "src/Vale.Employer.MongoDB/Vale.Employer.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.HttpApi": {
+      "path": "src/Vale.Employer.HttpApi/Vale.Employer.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.HttpApi.Client": {
+      "path": "src/Vale.Employer.HttpApi.Client/Vale.Employer.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Vale.Employer.TestBase": {
+      "path": "test/Vale.Employer.TestBase/Vale.Employer.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Vale.Employer.EntityFrameworkCore.Tests": {
+      "path": "test/Vale.Employer.EntityFrameworkCore.Tests/Vale.Employer.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Employer.MongoDB.Tests": {
+      "path": "test/Vale.Employer.MongoDB.Tests/Vale.Employer.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Employer.Domain.Tests": {
+      "path": "test/Vale.Employer.Domain.Tests/Vale.Employer.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Employer.Application.Tests": {
+      "path": "test/Vale.Employer.Application.Tests/Vale.Employer.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Employer.HttpApi.Host": {
+      "path": "host/Vale.Employer.HttpApi.Host/Vale.Employer.HttpApi.Host.abppkg",
+      "folder": "host"
+    },
+    "Vale.Employer.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Vale.Employer.HttpApi.Client.ConsoleTestApp/Vale.Employer.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Vale.Employer.AuthServer": {
+      "path": "host/Vale.Employer.AuthServer/Vale.Employer.AuthServer.abppkg",
+      "folder": "host"
+    },
+    "Vale.Employer.Host.Shared": {
+      "path": "host/Vale.Employer.Host.Shared/Vale.Employer.Host.Shared.abppkg",
+      "folder": "host"
+    }
+  }
+}

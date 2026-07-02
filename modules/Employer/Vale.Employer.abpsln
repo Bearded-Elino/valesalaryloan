@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Vale.Employer": {
+      "path": "Vale.Employer.abpmdl"
+    }
+  }
+}

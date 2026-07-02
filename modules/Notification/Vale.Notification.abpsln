@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Vale.Notification": {
+      "path": "Vale.Notification.abpmdl"
+    }
+  }
+}

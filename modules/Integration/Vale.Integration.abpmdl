@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Vale.Integration.Domain.Shared": {
+      "path": "src/Vale.Integration.Domain.Shared/Vale.Integration.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.Domain": {
+      "path": "src/Vale.Integration.Domain/Vale.Integration.Domain.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.Application.Contracts": {
+      "path": "src/Vale.Integration.Application.Contracts/Vale.Integration.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.Application": {
+      "path": "src/Vale.Integration.Application/Vale.Integration.Application.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.EntityFrameworkCore": {
+      "path": "src/Vale.Integration.EntityFrameworkCore/Vale.Integration.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.MongoDB": {
+      "path": "src/Vale.Integration.MongoDB/Vale.Integration.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.HttpApi": {
+      "path": "src/Vale.Integration.HttpApi/Vale.Integration.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.HttpApi.Client": {
+      "path": "src/Vale.Integration.HttpApi.Client/Vale.Integration.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Vale.Integration.TestBase": {
+      "path": "test/Vale.Integration.TestBase/Vale.Integration.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Vale.Integration.EntityFrameworkCore.Tests": {
+      "path": "test/Vale.Integration.EntityFrameworkCore.Tests/Vale.Integration.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Integration.MongoDB.Tests": {
+      "path": "test/Vale.Integration.MongoDB.Tests/Vale.Integration.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Integration.Domain.Tests": {
+      "path": "test/Vale.Integration.Domain.Tests/Vale.Integration.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Integration.Application.Tests": {
+      "path": "test/Vale.Integration.Application.Tests/Vale.Integration.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Integration.HttpApi.Host": {
+      "path": "host/Vale.Integration.HttpApi.Host/Vale.Integration.HttpApi.Host.abppkg",
+      "folder": "host"
+    },
+    "Vale.Integration.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Vale.Integration.HttpApi.Client.ConsoleTestApp/Vale.Integration.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Vale.Integration.AuthServer": {
+      "path": "host/Vale.Integration.AuthServer/Vale.Integration.AuthServer.abppkg",
+      "folder": "host"
+    },
+    "Vale.Integration.Host.Shared": {
+      "path": "host/Vale.Integration.Host.Shared/Vale.Integration.Host.Shared.abppkg",
+      "folder": "host"
+    }
+  }
+}

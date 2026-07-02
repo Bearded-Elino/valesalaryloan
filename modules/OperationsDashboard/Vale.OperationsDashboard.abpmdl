@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Vale.OperationsDashboard.Domain.Shared": {
+      "path": "src/Vale.OperationsDashboard.Domain.Shared/Vale.OperationsDashboard.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.Domain": {
+      "path": "src/Vale.OperationsDashboard.Domain/Vale.OperationsDashboard.Domain.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.Application.Contracts": {
+      "path": "src/Vale.OperationsDashboard.Application.Contracts/Vale.OperationsDashboard.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.Application": {
+      "path": "src/Vale.OperationsDashboard.Application/Vale.OperationsDashboard.Application.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.EntityFrameworkCore": {
+      "path": "src/Vale.OperationsDashboard.EntityFrameworkCore/Vale.OperationsDashboard.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.MongoDB": {
+      "path": "src/Vale.OperationsDashboard.MongoDB/Vale.OperationsDashboard.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.HttpApi": {
+      "path": "src/Vale.OperationsDashboard.HttpApi/Vale.OperationsDashboard.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.HttpApi.Client": {
+      "path": "src/Vale.OperationsDashboard.HttpApi.Client/Vale.OperationsDashboard.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Vale.OperationsDashboard.TestBase": {
+      "path": "test/Vale.OperationsDashboard.TestBase/Vale.OperationsDashboard.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Vale.OperationsDashboard.EntityFrameworkCore.Tests": {
+      "path": "test/Vale.OperationsDashboard.EntityFrameworkCore.Tests/Vale.OperationsDashboard.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.OperationsDashboard.MongoDB.Tests": {
+      "path": "test/Vale.OperationsDashboard.MongoDB.Tests/Vale.OperationsDashboard.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.OperationsDashboard.Domain.Tests": {
+      "path": "test/Vale.OperationsDashboard.Domain.Tests/Vale.OperationsDashboard.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.OperationsDashboard.Application.Tests": {
+      "path": "test/Vale.OperationsDashboard.Application.Tests/Vale.OperationsDashboard.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.OperationsDashboard.HttpApi.Host": {
+      "path": "host/Vale.OperationsDashboard.HttpApi.Host/Vale.OperationsDashboard.HttpApi.Host.abppkg",
+      "folder": "host"
+    },
+    "Vale.OperationsDashboard.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Vale.OperationsDashboard.HttpApi.Client.ConsoleTestApp/Vale.OperationsDashboard.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Vale.OperationsDashboard.AuthServer": {
+      "path": "host/Vale.OperationsDashboard.AuthServer/Vale.OperationsDashboard.AuthServer.abppkg",
+      "folder": "host"
+    },
+    "Vale.OperationsDashboard.Host.Shared": {
+      "path": "host/Vale.OperationsDashboard.Host.Shared/Vale.OperationsDashboard.Host.Shared.abppkg",
+      "folder": "host"
+    }
+  }
+}

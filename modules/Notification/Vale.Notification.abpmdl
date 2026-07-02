@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Vale.Notification.Domain.Shared": {
+      "path": "src/Vale.Notification.Domain.Shared/Vale.Notification.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.Domain": {
+      "path": "src/Vale.Notification.Domain/Vale.Notification.Domain.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.Application.Contracts": {
+      "path": "src/Vale.Notification.Application.Contracts/Vale.Notification.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.Application": {
+      "path": "src/Vale.Notification.Application/Vale.Notification.Application.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.EntityFrameworkCore": {
+      "path": "src/Vale.Notification.EntityFrameworkCore/Vale.Notification.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.MongoDB": {
+      "path": "src/Vale.Notification.MongoDB/Vale.Notification.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.HttpApi": {
+      "path": "src/Vale.Notification.HttpApi/Vale.Notification.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.HttpApi.Client": {
+      "path": "src/Vale.Notification.HttpApi.Client/Vale.Notification.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Vale.Notification.TestBase": {
+      "path": "test/Vale.Notification.TestBase/Vale.Notification.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Vale.Notification.EntityFrameworkCore.Tests": {
+      "path": "test/Vale.Notification.EntityFrameworkCore.Tests/Vale.Notification.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Notification.MongoDB.Tests": {
+      "path": "test/Vale.Notification.MongoDB.Tests/Vale.Notification.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Notification.Domain.Tests": {
+      "path": "test/Vale.Notification.Domain.Tests/Vale.Notification.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Notification.Application.Tests": {
+      "path": "test/Vale.Notification.Application.Tests/Vale.Notification.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Notification.HttpApi.Host": {
+      "path": "host/Vale.Notification.HttpApi.Host/Vale.Notification.HttpApi.Host.abppkg",
+      "folder": "host"
+    },
+    "Vale.Notification.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Vale.Notification.HttpApi.Client.ConsoleTestApp/Vale.Notification.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Vale.Notification.AuthServer": {
+      "path": "host/Vale.Notification.AuthServer/Vale.Notification.AuthServer.abppkg",
+      "folder": "host"
+    },
+    "Vale.Notification.Host.Shared": {
+      "path": "host/Vale.Notification.Host.Shared/Vale.Notification.Host.Shared.abppkg",
+      "folder": "host"
+    }
+  }
+}

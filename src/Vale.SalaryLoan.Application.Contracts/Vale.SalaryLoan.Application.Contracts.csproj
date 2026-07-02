@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Vale.SalaryLoan</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Vale.SalaryLoan.Domain.Shared\Vale.SalaryLoan.Domain.Shared.csproj" />
+	<ProjectReference Include="..\..\modules\Loan\src\Vale.Loan.Application.Contracts\Vale.Loan.Application.Contracts.csproj" />
+	<ProjectReference Include="..\..\modules\Mandate\src\Vale.Mandate.Application.Contracts\Vale.Mandate.Application.Contracts.csproj" />
+	<ProjectReference Include="..\..\modules\Employer\src\Vale.Employer.Application.Contracts\Vale.Employer.Application.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Volo.Abp.ObjectExtending" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.Account.Application.Contracts" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.Identity.Application.Contracts" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application.Contracts" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application.Contracts" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application.Contracts" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application.Contracts" Version="9.3.5" />
+  </ItemGroup>
+
+</Project>

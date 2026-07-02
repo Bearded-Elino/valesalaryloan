@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Vale.Identity.Domain.Shared": {
+      "path": "src/Vale.Identity.Domain.Shared/Vale.Identity.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.Domain": {
+      "path": "src/Vale.Identity.Domain/Vale.Identity.Domain.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.Application.Contracts": {
+      "path": "src/Vale.Identity.Application.Contracts/Vale.Identity.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.Application": {
+      "path": "src/Vale.Identity.Application/Vale.Identity.Application.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.EntityFrameworkCore": {
+      "path": "src/Vale.Identity.EntityFrameworkCore/Vale.Identity.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.MongoDB": {
+      "path": "src/Vale.Identity.MongoDB/Vale.Identity.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.HttpApi": {
+      "path": "src/Vale.Identity.HttpApi/Vale.Identity.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.HttpApi.Client": {
+      "path": "src/Vale.Identity.HttpApi.Client/Vale.Identity.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Vale.Identity.TestBase": {
+      "path": "test/Vale.Identity.TestBase/Vale.Identity.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Vale.Identity.EntityFrameworkCore.Tests": {
+      "path": "test/Vale.Identity.EntityFrameworkCore.Tests/Vale.Identity.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Identity.MongoDB.Tests": {
+      "path": "test/Vale.Identity.MongoDB.Tests/Vale.Identity.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Identity.Domain.Tests": {
+      "path": "test/Vale.Identity.Domain.Tests/Vale.Identity.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Identity.Application.Tests": {
+      "path": "test/Vale.Identity.Application.Tests/Vale.Identity.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Vale.Identity.HttpApi.Host": {
+      "path": "host/Vale.Identity.HttpApi.Host/Vale.Identity.HttpApi.Host.abppkg",
+      "folder": "host"
+    },
+    "Vale.Identity.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Vale.Identity.HttpApi.Client.ConsoleTestApp/Vale.Identity.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Vale.Identity.AuthServer": {
+      "path": "host/Vale.Identity.AuthServer/Vale.Identity.AuthServer.abppkg",
+      "folder": "host"
+    },
+    "Vale.Identity.Host.Shared": {
+      "path": "host/Vale.Identity.Host.Shared/Vale.Identity.Host.Shared.abppkg",
+      "folder": "host"
+    }
+  }
+}

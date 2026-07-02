@@ -1,0 +1,25 @@
+{
+  "Culture": "en",
+  "Texts": {
+    "AppName": "Vale Salary Loan",
+    "Menu:Home": "Home",
+    "LongWelcomeMessage": "Welcome to Vale Salary Loan. This is a partner salary loan management platform.",
+    "Welcome": "Welcome",
+    "Permission:SalaryLoan": "Salary Loan",
+    "Permission:Loans": "Loans",
+    "Permission:Loans.Apply": "Apply for Loan",
+    "Permission:Loans.View": "View Loans",
+    "Permission:Loans.Liquidate": "Liquidate Loan",
+    "Permission:Employer": "Employer",
+    "Permission:Employer.Manage": "Manage Employer",
+    "Permission:Employer.Verify": "Verify Employees",
+    "Permission:CreditOps": "Credit Operations",
+    "Permission:CreditOps.View": "View Credit Queue",
+    "Permission:CreditOps.Override": "Override Credit Decision",
+    "Permission:LoanOps": "Loan Operations",
+    "Permission:LoanOps.View": "View Loan Queue",
+    "Permission:LoanOps.FollowUp": "Log Follow-Up Action",
+    "Permission:Compliance": "Compliance",
+    "Permission:Compliance.KybReview": "Review KYB Documents"
+  }
+}
